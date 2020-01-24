@@ -15,4 +15,4 @@ because they will have the same paternal and maternal ids.
 
 # sibling inference
 siblings that do not have both parents present can be inferred because they have
-a relatedness between 0.38 and 0.62 and an IBS0 / IBS2 > 0.015 and < 0.05
+a relatedness between 0.38 and 0.62 and an IBS0 / IBS2 > 0.015 and < 0.052
