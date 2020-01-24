@@ -14,5 +14,17 @@ discovered and the kids will be implicitly indicated as siblings
 because they will have the same paternal and maternal ids.
 
 # sibling inference
-siblings that do not have both parents present can be inferred because they have
-a relatedness between 0.38 and 0.62 and an IBS0 / IBS2 > 0.015 and < 0.052
+siblings can be inferred (with or without parents) because they have
+a relatedness between 0.38 and 0.62 and an IBS0 / IBS2 > 0.015 and < 0.052.
+The relationship is indicated in the pedigree file by creating family-specific paternal and
+maternal ids.
+
+# inference with only 1 parent
+since siblings are inferred above, we already know the sibling status.
+if all siblings have IBS0 / IBS2 < 0.005 to same $sample, then that $sample
+can be assigned as the parent. (if both parents were present, they would have been assigned above).
+the relationship is indicated by updating the maternal (or paternal) id for each kid.
+
+# limitations
+
+this only works for first-degree relatives for high-quality samples. it will likely only work for exome and whole-genome
