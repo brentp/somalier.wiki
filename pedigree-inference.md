@@ -25,6 +25,10 @@ if all siblings have IBS0 / IBS2 < 0.005 to same $sample, then that $sample
 can be assigned as the parent. (if both parents were present, they would have been assigned above).
 the relationship is indicated by updating the maternal (or paternal) id for each kid.
 
+# family inference
+
+given 2 families A, B. If any pair of high-quality samples a, b have a relatedness > 0.2, the families will be merged. This 
+
 # limitations
 
-this only works for first-degree relatives for high-quality samples. it will likely only work for exome and whole-genome
+Other than simply joining families, this only works for first-degree relatives for high-quality samples. it will likely only work for exome and whole-genome
