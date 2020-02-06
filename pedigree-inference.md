@@ -31,4 +31,4 @@ given 2 families A, B. If any pair of high-quality samples a, b have a relatedne
 
 # limitations
 
-Other than simply joining families, this only works for first-degree relatives for high-quality samples. it will likely only work for exome and whole-genome
+Other than simply joining families, this only works for first-degree relatives for high-quality samples. It will likely only work for exome and whole-genome. `somalier` will not try to infer families between consanguineous parents.
